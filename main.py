@@ -1,9 +1,9 @@
 import os
 from bisect import*
-l=os.listdir('/input')[0]
-d=map(int,open('/input/'+l).read().split())
-t=open('/output/'+l[:-2]+'out','w').write
-for z in range(next(d)):
- r=[]
- for z,m in zip(range(next(d)),d):i=bisect_left(r,m);r[i:i+1]=m,
- t(f'{len(r)}\n')
+q=os.listdir('/input')[0]
+g=map(int,open('/input/'+q).read().split())
+h=open('/output/'+q[:-2]+'out','w').write
+for k in range(next(g)):
+ j=[]
+ for k,n in zip(range(next(g)),g):p=bisect_left(j,n);j[p:p+1]=n,
+ h(f'{len(j)}\n')
